@@ -1,0 +1,24 @@
+[package]
+name = "rfsc"
+version = "0.1.0"
+edition = "2021"
+description = "Random-forest-style proximity clustering for sparse single-cell-like matrices"
+license = "MIT"
+
+[lib]
+name = "rfsc"
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+rayon = "1.10"
+rand = "0.8"
+sprs = "0.11"
+thiserror = "1.0"
+
+[dev-dependencies]
+approx = "0.5"
+
+[dependencies.pyo3]
+version = "0.28.2"
+features = ["extension-module", "abi3-py38"]
